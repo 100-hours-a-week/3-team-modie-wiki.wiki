@@ -1,4 +1,4 @@
-# MODiE Wiki
+# MODiE
 
 ### 프로젝트 기간: 2025.02.17 ~
 ### [MODiE 서비스 바로가기](https://www.google.com)
