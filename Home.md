@@ -10,6 +10,9 @@
 > - [주요 기능](#주요-기능)
 > - [팀원 소개](#팀원-소개)
 > - [기술 스택](#기술-스택)
+> - [개발 일정](#개발-일정)
+> - [아키텍처 구조](#아키텍처-구조)
+> - [API 명세서](#API-명세서)
 > - [하위 위키 보기](#하위-위키-보기)
 
 <br />
@@ -46,6 +49,23 @@
 | **Frontend** | React, TS, Zustand, Tailwind, PWA, ESLint, Prettier |
 | **Backend** | Spring Boot, JPA, MySQL, WebSocket |
 | **DevOps** | GitHub Actions, Docker, Nginx, AWS |
+
+<br />
+
+## 개발 일정
+| 기간 | 주요 작업 |
+|------|-------------|
+| 2/17 ~  | 기획 |
+
+<br />
+
+## 아키텍처 구조
+
+<br />
+
+
+## API 명세서
+- [Google Sheet](https://docs.google.com/spreadsheets/d/15-FcYp0_XYGt4Zs8TPxn_4znBbTJTRuxihUqwxfY93w/edit?gid=1878554884#gid=1878554884)
 
 <br />
 
