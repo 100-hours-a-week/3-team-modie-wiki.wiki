@@ -70,5 +70,5 @@
 <br />
 
 ## 하위 위키 보기
-- [Frontend Wiki 바로가기](하위페이지링크)
+- [Frontend Wiki 바로가기](https://github.com/100-hours-a-week/3-team-modie-wiki/wiki/Frontend-Wiki)
 - [Backend Wiki 바로가기](https://github.com/100-hours-a-week/3-team-modie-wiki/wiki/Backend-Wiki)
