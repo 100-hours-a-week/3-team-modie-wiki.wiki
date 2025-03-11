@@ -16,8 +16,8 @@
 
 ### API 명세서
 
-## 하위 위키 보기
-## [Frontend Wiki 바로가기](https://github.com/100-hours-a-week/3-team-modie-wiki/wiki/Frontend-Wiki)
+### 하위 위키 보기
+[Frontend Wiki 바로가기](https://github.com/100-hours-a-week/3-team-modie-wiki/wiki/Frontend-Wiki)
 > - 목차
 > - 개발 일정
 > - 컨벤션 룰
@@ -28,7 +28,7 @@
 > - 코드 품질 관리 도구
 > - 테스트 전략
 
-## [Backend Wiki 바로가기](https://github.com/100-hours-a-week/3-team-modie-wiki/wiki/Backend-Wiki)
+[Backend Wiki 바로가기](https://github.com/100-hours-a-week/3-team-modie-wiki/wiki/Backend-Wiki)
 > - 목차
 > - 개발 일정
 > - 컨벤션 룰
