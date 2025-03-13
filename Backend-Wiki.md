@@ -1,6 +1,7 @@
 # MODiE Backend Wiki
 
 ### [MODiE 서비스 바로가기](https://www.google.com)
+[MODiE Backend Repository](https://github.com/100-hours-a-week/3-team-modie-be)
 
 <br />
 
