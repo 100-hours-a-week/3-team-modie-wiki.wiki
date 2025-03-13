@@ -50,6 +50,9 @@
 | **TanStack Query** | **서버 상태 관리 (API 데이터 요청/캐싱/로딩 상태 처리)** |
 | **Axios** | API 요청 라이브러리 |
 | **PWA** | Progressive Web App 기능 (알림, 오프라인, 홈화면 설치 등) |
+| **React Loading Skeleton** | 로딩 상태 UX 개선을 위한 Skeleton 컴포넌트 |
+| **Commitlint** | 커밋 메시지 규칙 검사 (Conventional Commit 체크) |
+| **Semantic Release** | 커밋 기반 자동 버전 관리 및 릴리즈 생성 |
 
 <br />
 
