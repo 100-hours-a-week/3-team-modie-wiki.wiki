@@ -92,7 +92,7 @@ deploy | 배포 관련 변경
 </code></pre>
 
 예시
-<pre><code>feat: 사용자 로그인 API 추가
+<pre><code>feat: 사용자 로그인 API 추가 (#1234)
 
 JWT 기반 인증을 적용하여 사용자 로그인을 처리하는 API를 추가함.
 
