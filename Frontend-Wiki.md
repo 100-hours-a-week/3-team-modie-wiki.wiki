@@ -84,19 +84,20 @@
 | !BREAKING CHANGE | 커다란 API 변경의 경우 |
 | !HOTFIX | 급하게 치명적인 버그를 고쳐야 하는 경우 |
 ### PR 컨벤션
-| 아이콘 | 코드 | 설명 |
+ex) ✨ Feature - 메인 페이지 UI 구현
+| 아이콘 | 의미 | 설명 |
 | --- | --- | --- |
-| 🧑🏻‍🎨 | :art | Improve code structure/formatting |
-| ⚡️ | :zap | Performance improvement |
-| 🔥 | :fire | Delete code/files |
-| 🐛 | :bug | Fix bugs |
-| 🚑 | :ambulance | Urgent fixes |
-| ✨ | :sparkles | Introduce new features |
-| 💄 | :lipstick | Add/modify UI/style files |
-| ⏪ | :rewind | Revert changes |
-| 🔀 | :twisted_rightwards_arrows | Merge branches |
-| 💡 | :bulb | Add/modify comments |
-| 🗃 | :card_file_box | Database-related changes |
+| 🧑🏻‍🎨 | 코드 구조 개선 | 코드 포맷팅, 리팩토링 등 구조 개선 작업 |
+| ⚡️ | 성능 개선 | 렌더링 최적화, 불필요한 연산 제거 등 |
+| 🔥 | 코드/파일 제거 | 사용하지 않는 코드, 파일, 주석 제거 |
+| 🐛 | 버그 수정 | 기능 오류, 예외 처리 등 수정 |
+| 🚑 | 긴급 수정 | 배포 후 급한 문제나 핫픽스 처리 |
+| ✨ | 기능 추가 | 새로운 기능 구현 |
+| 💄 | UI/스타일 수정 | 스타일 변경, 디자인 반영 등 |
+| ⏪ | 변경 사항 되돌리기 | 이전 커밋/PR 되돌리기 |
+| 🔀 | 브랜치 병합 | 기능 브랜치 병합(Merge) |
+| 💡 | 주석 추가/수정| 코드 이해를 위한 주석 보완 |
+| 🗃 | DB 관련 변경| DB 스키마, 쿼리, 마이그레이션 등 변경 |
 
 <br />
 
@@ -122,6 +123,8 @@
 | **React Loading Skeleton** | 로딩 상태 UX 개선을 위한 Skeleton 컴포넌트 |
 | **Commitlint** | 커밋 메시지 규칙 검사 (Conventional Commit 체크) |
 | **Semantic Release** | 커밋 기반 자동 버전 관리 및 릴리즈 생성 |
+| **React Loading Skeleton** | **로딩 UX 개선을 위한 Skeleton 컴포넌트** |
+| **Day.js** | **경량 날짜 처리 라이브러리 (moment.js 대체)** |
 
 <br />
 
