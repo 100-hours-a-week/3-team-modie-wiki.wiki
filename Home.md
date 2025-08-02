@@ -24,9 +24,9 @@
 <br />
 
 ## 주요 기능
-- 모임 개설 / 참여 / 삭제 
+- 모임 관리 (개설 / 참여 / 삭제)
 - 실시간 채팅 기능
-- 푸시 알림(PWA 기반)
+- 푸시 알림(FCM 기반)
 - 사용자 카카오 로그인/회원가입
 
 <br />
@@ -34,19 +34,19 @@
 ## 팀원 소개
 | 이름 | 역할 | 주요 업무 |
 |------|------|------------|
-| aaron.hwang (황지원) | 백엔드 | |
-| danny.oh (오예찬) | 백엔드 | |
 | hazel.park (박희진) | 프론트엔드 | |
-| hyuk.kim (김상혁) | 백엔드 | |
+| hyuk.kim (김상혁) | 풀스택 | |
+| aaron.hwang (황지원) | 백엔드 | |
 | jade.lee (이태환) | 백엔드 | |
 | urung.lee (이우형) | 백엔드 | |
+| danny.oh (오예찬) | 데브옵스 | |
 
 <br />
 
 ## 기술 스택
 | 분류 | 기술 |
 |------|-----------------------------|
-| **Frontend** | React, TS, Zustand, Tailwind, PWA, ESLint, Prettier |
+| **Frontend** | React, TypeScript, Zustand, Tailwind, FCM, ESLint, Prettier |
 | **Backend** | Spring Boot, JPA, MySQL, WebSocket |
 | **DevOps** | GitHub Actions, Docker, Nginx, AWS |
 
